@@ -1,0 +1,56 @@
+body {
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: green;
+    color: white;
+}
+
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 2560px;
+    }
+}
+
+.title {
+    margin: 50px 0px 75px 0px;
+}
+
+.rock-image {
+    width: 20%;
+    margin: 10px;
+}
+
+.paper-image, .scissors-image {
+    width: 20%;
+    margin: 10px;
+}
+
+.select {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.results {
+    margin: 75px 0px;
+}
+
+.scoreboard {
+    display: inline;
+    margin: 0px 15px;
+}
+
+#win {
+    color: #41f53b;
+}
+
+#tie {
+    color: #f5dc3b;
+}
+
+#loss {
+    color: #f56a3b;
+}
